@@ -1016,14 +1016,14 @@ public class IntroActivity extends BaseFragment implements NotificationCenter.No
             if (startMessagingButtonBackground != null && (buttonColor1 != lastButtonColor1 || buttonColor2 != lastButtonColor2)) {
                 lastButtonColor1 = buttonColor1;
                 lastButtonColor2 = buttonColor2;
-                startMessagingButtonBackground.setColors(new int[]{buttonColor1, buttonColor2});
+                startMessagingButtonBackground.setColors(new int[]{0xFF6230E8, 0xFFA855F7});new int[]{buttonColor1, buttonColor2});
             }
             final int logoColor = Theme.multAlpha(getThemedColor(Theme.key_actionBarDefaultTitle), 0.9f);
             if (logoDrawable != null && logoColor != lastLogoColor) {
                 lastLogoColor = logoColor;
                 logoDrawable.setColorFilter(logoColor, PorterDuff.Mode.MULTIPLY);
             }
-            fragmentView.setBackgroundColor(Theme.getColor(Theme.key_windowBackgroundWhite));
+            fragmentView.setBackgroundColor(0xFF101016);Theme.getColor(Theme.key_windowBackgroundWhite));
             if (switchLanguageTextView != null) {
                 switchLanguageTextView.setTextColor(Theme.getColor(Theme.key_windowBackgroundWhiteBlueText4));
             }
@@ -1044,11 +1044,11 @@ public class IntroActivity extends BaseFragment implements NotificationCenter.No
                     View ch = viewPager.getChildAt(i);
                     TextView headerTextView = ch.findViewWithTag(pagerHeaderTag);
                     if (headerTextView != null) {
-                        headerTextView.setTextColor(Theme.getColor(Theme.key_windowBackgroundWhiteBlackText));
+                        headerTextView.setTextColor(0xFFFFFFFF);Theme.getColor(Theme.key_windowBackgroundWhiteBlackText));
                     }
                     TextView messageTextView = ch.findViewWithTag(pagerMessageTag);
                     if (messageTextView != null) {
-                        messageTextView.setTextColor(Theme.getColor(Theme.key_windowBackgroundWhiteBlackText));
+                        messageTextView.setTextColor(0xFFB8B8CC);Theme.getColor(Theme.key_windowBackgroundWhiteBlackText));
                     }
                 }
             }
