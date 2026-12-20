@@ -333,7 +333,7 @@ public class IntroActivity extends BaseFragment implements NotificationCenter.No
             }
         });
 
-        startMessagingButtonBackground = new GradientDrawable(GradientDrawable.Orientation.LEFT_RIGHT, null);
+        startMessagingButtonBackground = new GradientDrawable(GradientDrawable.Orientation.LEFT_RIGHT, new int[]{0xFF6230E8, 0xFFA855F7});
         startMessagingButton = new TextView(context) {
             private final CellFlickerDrawable cellFlickerDrawable = new CellFlickerDrawable(); {
                 cellFlickerDrawable.drawFrame = false;
